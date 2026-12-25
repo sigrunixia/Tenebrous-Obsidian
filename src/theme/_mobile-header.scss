@@ -1,0 +1,12 @@
+body.is-mobile.is-floating-nav.is-phone .view-header {
+	background-color: var(--background-primary);
+}
+
+body.is-mobile.is-floating-nav.is-phone .view-header::before {
+	content: "";
+	position: absolute;
+	inset-inline: 0;
+	bottom: 100%;
+	height: var(--view-header-top-offset);
+	background-color: inherit;
+}
