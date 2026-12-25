@@ -1,0 +1,18 @@
+@use '../lib/radius';
+
+body.is-mobile {
+	--navbar-radius: #{radius.$radius};
+	--mobile-sidebar-radius: 0;
+	--radius-xl: #{radius.$radius};
+	--touch-radius-xxs: #{radius.$radius};
+	--touch-radius-xs: #{radius.$radius};
+	--touch-radius-s: #{radius.$radius};
+	--touch-radius-m: #{radius.$radius};
+	--touch-radius-l: #{radius.$radius};
+	--touch-radius-xl: #{radius.$radius};
+	--clickable-icon-radius: #{radius.$radius};
+	--embed-action-radius: #{radius.$radius};
+	--search-input-radius: #{radius.$radius};
+	--setting-items-radius: #{radius.$radius};
+	--tab-switcher-preview-radius: #{radius.$radius};
+}
